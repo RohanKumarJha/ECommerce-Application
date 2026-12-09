@@ -1,0 +1,18 @@
+
+server:
+  port: ${IDENTITY_SERVICE_HOST_PORT:8081}
+
+spring:
+  application:
+    name: Identity-Microservice
+  profiles:
+    active: local
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
